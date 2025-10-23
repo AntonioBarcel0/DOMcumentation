@@ -42,4 +42,4 @@
 
 20. Ídem ejercicio 19 con el añadido de que deberá haber un botón para modificar registros.
 
-21. Un formulario con tres campos, nombre, apellido y color favorito por string (entre tres opciones pre determinadas) y un botón. El botón deberá ingresar en una caja el nombre, el apellido y el color favorito correspondientes. El color favorito debe estar ingresado en la caja como imagen (un cuadrado rojo, por ejemplo). El botón debe poder ser reutilizado varias veces para reemplazar el contenido de la caja.
+21. Un formulario con tres campos, nombre, apellido y color favorito por string (entre tres opciones pre determinadas) y un botón. El botón deberá ingresar en una caja el nombre, el apellido y el color favorito correspondientes. El color favorito debe estar ingresado en la caja como imagen (un cuadrado rojo, por ejemplo). El botón debe poder ser reutilizado varias veces para reemplazar el contenido de la caja.# documentationDOM
